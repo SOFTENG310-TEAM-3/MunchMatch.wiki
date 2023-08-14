@@ -1,0 +1,1 @@
+Here you can you view the contributions of all individuals
