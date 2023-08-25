@@ -17,7 +17,7 @@
 # Meeting 4 (Wednesday 16th August)
 ### Meeting skipped due to assignments 
 
-# Meeting 4 (Friday 25th August)
+# Meeting 5 (Friday 25th August)
 
  - [ ] Finish wiki
  - [ ] Update README
