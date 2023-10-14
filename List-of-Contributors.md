@@ -8,5 +8,10 @@ Here is a list of contributors
 | TEAM 3 | James Gai|[jgai284](https://github.com/jgai284)|jgai284|
 | TEAM 3 | Chauncey Xu|[xxu511](https://github.com/xxu511)|xxu511|
 | TEAM 3 | Tanishq Ranjith|[tanagrams](https://github.com/tanagrams)|tran631|
-
+| TEAM 8 | Jackson Schofield|[Jackson-Schofield](https://github.com/Jackson-Schofield)|jsch790|
+| TEAM 8 | Ben Martin|[bmar268](https://github.com/bmar268)|bmar268|
+| TEAM 8 | Devesh Duptala|[duptala](https://github.com/duptala)|ddup656|
+| TEAM 8 | Ariel Wang|[arielyxw](https://github.com/arielyxw)|wany468|
+| TEAM 8 | Emily Zou|[boxy8](https://github.com/boxy8)|yzou415|
+| TEAM 8 | Michael Hardy|[mhardy88](https://github.com/mhardy88)|mhar860|
 
