@@ -162,7 +162,7 @@
 
 **Next meeting**: Friday 5:15-6
 
-## A3 Meeting 2 - Async updates through Discord (Tuesday 10th October)
+## A3 Meeting 3 - A3 Task Updates (Tuesday 10th October)
 
 ### Discussion
 
