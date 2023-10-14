@@ -60,6 +60,7 @@
 - **Deliverables**: 27 September 6pm
 - **Presentation**: 29 September 4pm
 
+### Discussion
 - **Explore a way for users to narrow down their choices** - Michael & Ben
   - Like a quiz that narrows down choices (done)
   - Style Updates (in progress)
@@ -84,6 +85,7 @@
 - **Deliverables**: 27 September 6pm
 - **Presentation**: 29 September 4pm
 
+### Discussion
 - **Explore a way for users to narrow down their choices** - Michael & Ben
   - Style Updates (done)
 
