@@ -1,4 +1,4 @@
-#A1 Meetings
+# A1 Meetings
 
 ## Meeting 1 (Monday 24th July)
 
@@ -25,7 +25,7 @@
  - [ ] Update README
  - [ ] Fix Sonar issues
 
-#A2 Meetings
+# A2 Meetings
 
 ## Meeting 1 - A2 Plan
 
