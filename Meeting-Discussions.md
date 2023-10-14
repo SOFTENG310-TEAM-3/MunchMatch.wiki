@@ -27,7 +27,7 @@
 
 # A2 Meetings
 
-## Meeting 1 - A2 Plan
+## Meeting 1 - A2 Plan (Wednesday 20th September)
 
 ### Deadlines
 - **Deliverables**: 27 September 6pm
@@ -53,3 +53,47 @@
   - Button hover changes cursor
 
 **Next meeting**: Friday - 11 am
+
+## Meeting 2 - A2 Update (Friday 22th September)
+
+### Deadlines
+- **Deliverables**: 27 September 6pm
+- **Presentation**: 29 September 4pm
+
+- **Explore a way for users to narrow down their choices** - Michael & Ben
+  - Like a quiz that narrows down choices (done)
+  - Style Updates (in progress)
+
+- **Explore different ways of randomizing and visualizing it for the user** - Jackson & Devesh (in progress)
+  - Find a library
+
+- **Refactor** - Ariel & Emily
+  - Update documentation (done)
+  - Categories into JSON - try and complete by Friday (nearly done)
+  - Add issues to GitHub (done)
+  - Button hover changes cursor (done)
+
+- **Additional Tasks**
+  - Refactor css files - Ariel & Michael
+
+**Next meeting**: Monday- 7 pm
+
+## Meeting 3 - A2 Final Meeting (Monday 25th September)
+
+### Deadlines
+- **Deliverables**: 27 September 6pm
+- **Presentation**: 29 September 4pm
+
+- **Explore a way for users to narrow down their choices** - Michael & Ben
+  - Style Updates (done)
+
+- **Explore different ways of randomizing and visualizing it for the user** - Jackson & Devesh (done)
+  - Find a library
+
+- **Refactor** - Ariel & Emily
+  - Categories into JSON - try and complete by Friday (done)
+
+- **Additional Tasks**
+  - Refactor css files - Ariel & Michael (done)
+
+- **Make Slides for Presentation** - everyone
