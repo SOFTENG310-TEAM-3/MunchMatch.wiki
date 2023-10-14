@@ -99,3 +99,95 @@
   - Refactor css files - Ariel & Michael (done)
 
 - **Make Slides for Presentation** - everyone
+
+# A3 Meetings
+
+## A3 Meeting 1 - A3 Planning (Friday 6th October)
+
+### Feature Ideas
+
+- **Share to social media (NEW FEATURE)** - Emily & Ariel
+  - Copy link
+  - Email…
+  - Facebook
+  - Twitter
+  - Share icon button -> pop-up card with copy link + email, Facebook, Twitter buttons
+  - Copy link functionality
+  - Email
+  - (Perhaps Facebook and Twitter)
+
+- **Finish Jackson's PR (IMPROVEMENT)** - Jackson
+
+- **Either thingy (NEW FEATURE)** - Devesh & Jackson
+
+- **Add more foods (IMPROVEMENT)** - Emily & Ariel
+
+- **Add more quiz questions (IMPROVEMENT)** - Emily & Ariel
+
+- **Filtering (NEW FEATURE, backup)** - Michael & Ben
+
+- **2 x App store elicitations (one team per elicitation)**
+  - 1x Devesh and Jackson
+  - 1x Michael & Ben
+
+**Next meeting**: Tuesday
+
+## A3 Meeting 2 - Async updates through Discord (Tuesday 10th October)
+
+### Discussion
+
+- **Share to social media (NEW FEATURE)** - Emily & Ariel (in progress)
+  - Copy link
+  - Email…
+  - Facebook
+  - Twitter
+  - Share icon button -> pop-up card with copy link + email, Facebook, Twitter buttons
+  - Copy link functionality
+  - Email
+  - (Perhaps Facebook and Twitter)
+
+- **Finish Jackson's PR (IMPROVEMENT)** - Jackson (in progress)
+
+- **Either thingy (NEW FEATURE)** - Devesh & Jackson (nearly done)
+
+- **Add more foods (IMPROVEMENT)** - Emily & Ariel (not yet started)
+
+- **Add more quiz questions (IMPROVEMENT)** - Emily & Ariel (not yet started)
+
+- **Filtering (NEW FEATURE, backup)** - Michael & Ben (in progress)
+
+- **2 x App store elicitations (one team per elicitation)**
+  - 1x Devesh and Jackson (done)
+  - 1x Michael & Ben (nearly done)
+
+**Next meeting**: Friday 5:15-6
+
+## A3 Meeting 2 - Async updates through Discord (Tuesday 10th October)
+
+### Discussion
+
+- **Share to social media (NEW FEATURE)** - Emily & Ariel (nearly done)
+  - Copy link
+  - Email…
+  - Facebook
+  - Twitter
+  - Share icon button -> pop-up card with copy link + email, Facebook, Twitter buttons
+  - Copy link functionality
+  - Email
+  - (Perhaps Facebook and Twitter)
+
+- **Finish Jackson's PR (IMPROVEMENT)** - Jackson (nearly done)
+
+- **Either thingy (NEW FEATURE)** - Devesh & Jackson (done)
+
+- **Add more foods (IMPROVEMENT)** - Emily & Ariel (not yet started)
+
+- **Add more quiz questions (IMPROVEMENT)** - Emily & Ariel (not yet started)
+
+- **Filtering (NEW FEATURE, backup)** - Michael & Ben (done)
+
+- **2 x App store elicitations (one team per elicitation)**
+  - 1x Devesh and Jackson (done)
+  - 1x Michael & Ben (done)
+
+**Next meeting**: Tuesday 1-2
