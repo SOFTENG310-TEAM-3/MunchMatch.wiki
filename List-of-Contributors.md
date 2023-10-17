@@ -19,7 +19,7 @@
 
 | Contributor   | Tasks |
 |---------------|-------|
-| Ariel Wang  |  |
+| Ariel Wang  |  New feature share functionality <br> Added more quiz questions |
 | Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub |
 | Emily Zou |  |
 | Ben Martin    | |
