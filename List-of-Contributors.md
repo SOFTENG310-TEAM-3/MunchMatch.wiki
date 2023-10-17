@@ -20,7 +20,7 @@
 | Contributor   | Tasks |
 |---------------|-------|
 | Ariel Wang  |  New feature share functionality <br> Added more quiz questions |
-| Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub |
+| Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub <br> Refactoring of css files <br> Style updates |
 | Emily Zou |  |
 | Ben Martin    | |
 | Jackson Schofield   |  |
