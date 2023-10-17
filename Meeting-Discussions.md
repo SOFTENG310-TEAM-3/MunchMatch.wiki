@@ -191,3 +191,10 @@
   - 1x Michael & Ben (done)
 
 **Next meeting**: Tuesday 1-2
+## A3 Meeting 4 - A3 Task Updates & Polishing for submission (Tuesday 17th October)
+
+### Discussion
+
+- **Completed new features implementations
+
+- **Polishing documentations for submission
