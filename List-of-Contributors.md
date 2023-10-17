@@ -1,4 +1,4 @@
-Here is a list of contributors 
+## Here is a list of contributors 
 
 |Team|Name|Github Username|UPI|
 |--|--|--|--|
@@ -14,4 +14,17 @@ Here is a list of contributors
 | TEAM 8 | Ariel Wang|[arielyxw](https://github.com/arielyxw)|wany468|
 | TEAM 8 | Emily Zou|[boxy8](https://github.com/boxy8)|yzou415|
 | TEAM 8 | Michael Hardy|[mhardy88](https://github.com/mhardy88)|mhar860|
+
+## Contributions
+
+| Contributor   | Tasks |
+|---------------|-------|
+| Ariel Wang  |  |
+| Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub |
+| Emily Zou |  |
+| Ben Martin    | |
+| Jackson Schofield   |  |
+| Devesh Duptala    |  |
+
+
 
