@@ -120,8 +120,6 @@
 
 - **Either thingy (NEW FEATURE)** - Devesh & Jackson
 
-- **Add more foods (IMPROVEMENT)** - Emily & Ariel
-
 - **Add more quiz questions (IMPROVEMENT)** - Emily & Ariel
 
 - **Filtering (NEW FEATURE, backup)** - Michael & Ben
@@ -149,8 +147,6 @@
 - **Finish Jackson's PR (IMPROVEMENT)** - Jackson (in progress)
 
 - **Either thingy (NEW FEATURE)** - Devesh & Jackson (nearly done)
-
-- **Add more foods (IMPROVEMENT)** - Emily & Ariel (not yet started)
 
 - **Add more quiz questions (IMPROVEMENT)** - Emily & Ariel (not yet started)
 
@@ -180,8 +176,6 @@
 
 - **Either thingy (NEW FEATURE)** - Devesh & Jackson (done)
 
-- **Add more foods (IMPROVEMENT)** - Emily & Ariel (not yet started)
-
 - **Add more quiz questions (IMPROVEMENT)** - Emily & Ariel (not yet started)
 
 - **Filtering (NEW FEATURE, backup)** - Michael & Ben (done)
@@ -195,6 +189,6 @@
 
 ### Discussion
 
-- **Completed new features implementations
+- **Completed all new features implementations
 
 - **Polishing documentations for submission
