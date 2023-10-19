@@ -24,7 +24,7 @@
 | Emily Zou |  |
 | Ben Martin    | Initial quiz functionality <br> Filter/sort options feature <br> Documentation (README) |
 | Jackson Schofield   |  |
-| Devesh Duptala    |  |
+| Devesh Duptala    | Spinning wheel feature functionality <br> Initial 'This or That' feature |
 
 
 
