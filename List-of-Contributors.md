@@ -22,7 +22,7 @@
 | Ariel Wang  |  New feature share functionality <br> Added more quiz questions |
 | Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub <br> Refactoring of css files <br> Style updates |
 | Emily Zou |  |
-| Ben Martin    | |
+| Ben Martin    | Initial quiz functionality <br> Filter/sort options feature |
 | Jackson Schofield   |  |
 | Devesh Duptala    |  |
 
