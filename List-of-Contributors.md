@@ -21,7 +21,7 @@
 |---------------|-------|
 | Ariel Wang  |  New feature share functionality <br> Added more quiz questions |
 | Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub <br> Refactoring of css files <br> Style updates |
-| Emily Zou |  |
+| Emily Zou | Share feature <br> Food options refactor  |
 | Ben Martin    | Initial quiz functionality <br> Filter/sort options feature <br> Documentation (README) |
 | Jackson Schofield   |  |
 | Devesh Duptala    | Spinning wheel feature functionality <br> Initial 'This or That' feature |
