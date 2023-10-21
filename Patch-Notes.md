@@ -65,3 +65,29 @@ Here is a list of path notes from previous and current releases of MunchMatch™
 * confetti and slot machine features by @Jackson-Schofield in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/70
 
 **Full Changelog**: https://github.com/SOFTENG310-TEAM-3/MunchMatch/compare/v1.0.0...v1.1.0
+
+# v2.0.0
+## New Features
+* Share restaurants to social media
+* This or that feature
+* Filter/sort restaurants by rating and price
+
+## What's Changed
+* Implemented new feature task for A3 by @duptala in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/80
+* Fixed #70 PR Issues by @Jackson-Schofield in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/81
+* Feat/share to socials UI by @arielyxw in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/76
+* Feat/populate share modal by @boxy8 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/84
+* Add pie chart to either by @Jackson-Schofield in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/83
+* Copy link for sharing by @arielyxw in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/85
+* Added more quiz questions and removed a duplicate method by @arielyxw in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/87
+* style: altered the styles to make surprise me page look cleaner. by @bmar268 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/90
+* Feat/social share functionality by @boxy8 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/88
+* docs: updated the readme. by @bmar268 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/91
+* Feat/sorting options by @bmar268 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/78
+* fix: fixed error in last quiz question. by @bmar268 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/92
+* quick fix to change either to this or that by @mhardy88 in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/94
+
+## New Contributors
+* @Jackson-Schofield made their first contribution in https://github.com/SOFTENG310-TEAM-3/MunchMatch/pull/81
+
+**Full Changelog**: https://github.com/SOFTENG310-TEAM-3/MunchMatch/compare/v1.1.0...v2.0.0
