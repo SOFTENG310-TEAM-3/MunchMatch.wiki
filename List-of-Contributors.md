@@ -23,7 +23,7 @@
 | Michael Hardy | Documentation (Wiki) <br> Added some issues to GitHub <br> Refactoring of css files <br> Style updates |
 | Emily Zou | Share feature <br> Food options refactor  |
 | Ben Martin    | Initial quiz functionality <br> Filter/sort options feature <br> Documentation (README) |
-| Jackson Schofield   | Added confetti and sound functionality with slot machine. Add Live pie chart to this or that feature  |
+| Jackson Schofield   | Added confetti and sound functionality with slot machine <br> Add Live pie chart to this or that feature  |
 | Devesh Duptala    | Spinning wheel feature functionality <br> Initial 'This or That' feature |
 
 
